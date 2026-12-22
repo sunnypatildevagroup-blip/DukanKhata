@@ -122,7 +122,7 @@ class PdfWriter(private val footer: (Int) -> String) {
     }
 
     fun rule() {
-        ensure(8)
+        ensure(8f)
         paint.color = Color.LTGRAY
         paint.strokeWidth = 1f
         canvas!!.drawLine(margin, y + 2, width - margin, y + 2, paint)

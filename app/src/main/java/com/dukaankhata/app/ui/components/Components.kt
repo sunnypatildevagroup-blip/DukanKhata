@@ -12,7 +12,6 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.matchParentSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -146,7 +145,7 @@ fun DkTopBar(title: String, onBack: (() -> Unit)? = null, actions: @Composable R
         actions = actions,
         colors = TopAppBarDefaults.topAppBarColors(
             containerColor = DK.Bg, titleContentColor = DK.Text,
-            navigationIconColor = DK.Text, actionIconContentColor = DK.Text
+            navigationIconContentColor = DK.Text, actionIconContentColor = DK.Text
         )
     )
 }
