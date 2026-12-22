@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reminder_tpl_en" translatable="false">Hello %1$s, %2$s is pending in your account at %3$s. Please pay when convenient. Thank you.</string>
+    <string name="reminder_tpl_hi" translatable="false">Namaste %1$s ji, aapke khate mein %2$s baki hain. Kripya suvidha anusaar payment kar dein. Dhanyavaad. - %3$s</string>
+</resources>
